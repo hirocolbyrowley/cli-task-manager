@@ -1,0 +1,32 @@
+# Maven（ビルド時に自動生成されるフォルダ・バックアップ）
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+
+# Java（コンパイル済みファイル・エラーログ）
+*.class
+*.jar
+*.war
+hs_err_pid*
+
+# SQLite（ローカル動作確認用のDBファイル）
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+*.db-shm
+
+# IDE / エディタ（個人の環境設定）
+.vscode/
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.factorypath
+
+# OS（自動生成されるキャッシュファイル）
+.DS_Store
+Thumbs.db
